@@ -892,6 +892,7 @@ DATA.wp.push({id:'wx',day:1,name:'Vivac adelantado (opcional)',lat:36.6733,lon:-
 
 /* ---------- Mapa ---------- */
 const map = L.map('map',{zoomControl:true,preferCanvas:true}).setView([36.73,-5.32],11);
+map.setMaxBounds([[36.65,-5.52],[36.80,-5.12]]);map.options.maxBoundsViscosity=1;map.setMinZoom(11);
 const BASES = {
  topo:{name:'Topo',url:'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',opt:{maxZoom:17,subdomains:'abc',attribution:'© OpenStreetMap, SRTM · OpenTopoMap'}},
  esri:{name:'Relieve',url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',opt:{maxZoom:18,attribution:'© Esri'}},
@@ -923,6 +924,8 @@ const baseLayers={};let baseKey='topo';
 Object.keys(BASES).forEach(k=>{baseLayers[k]=new CachedTiles(k,BASES[k].url,BASES[k].opt)});
 baseLayers[baseKey].addTo(map);
 const trailsLayer=new CachedTiles('trails','https://tile.waymarkedtrails.org/hiking/{z}/{x}/{y}.png',{maxZoom:18,opacity:.85,attribution:'© Waymarked Trails'});
+function setOverzoom(off){const all=[...Object.values(baseLayers),trailsLayer];all.forEach(l=>{if(l._mz===undefined)l._mz=l.options.maxZoom;l.options.maxNativeZoom=off?16:undefined;l.options.maxZoom=off?19:l._mz});map.setMaxZoom(19);all.forEach(l=>{if(map.hasLayer(l))l.redraw()})}
+window.addEventListener('offline',()=>setOverzoom(true));window.addEventListener('online',()=>setOverzoom(false));if(navigator.onLine===false)setOverzoom(true);
 const bar=document.getElementById('basebar');
 Object.keys(BASES).forEach(k=>{
   const b=document.createElement('button');b.className='basebtn';b.textContent=BASES[k].name;b.setAttribute('aria-pressed',k===baseKey);
@@ -1027,7 +1030,7 @@ function routeTiles(zmin,zmax){
       for(let s=0;s<steps;s++){
         const lat=a.lat+(b.lat-a.lat)*s/steps,lon=a.lng+(b.lng-a.lng)*s/steps;
         for(let z=zmin;z<=zmax;z++){
-          const [x,y]=tileXY(lat,lon,z),r=(z>=13&&z<=14)?1:0;
+          const [x,y]=tileXY(lat,lon,z),r=(z>=13&&z<=15)?1:0;
           for(let dx=-r;dx<=r;dx++)for(let dy=-r;dy<=r;dy++)set.add(z+'/'+(x+dx)+'/'+(y+dy));
         }
       }
@@ -1038,13 +1041,12 @@ function routeTiles(zmin,zmax){
 let saving=false,cancelSave=false;
 async function saveRoute(){
   if(saving){cancelSave=true;return}
-  const targets=[[baseKey,baseLayers[baseKey]]];
-  if(map.hasLayer(trailsLayer))targets.push(['trails',trailsLayer]);
-  const tiles=routeTiles(11,15),jobs=[];
+  const targets=[[baseKey,baseLayers[baseKey]],['trails',trailsLayer]];
+  const tiles=routeTiles(11,16),jobs=[];
   for(const [key,layer] of targets)for(const t of tiles){const [z,x,y]=t.split('/').map(Number);const k=layer.cacheKey(z,x,y);if(!(await DB.has(k)))jobs.push({k,url:layer.getTileUrl({x,y,z})})}
   const total=tiles.length*targets.length;
   if(jobs.length===0){say('La ruta ya está guardada para esta capa ('+total+' mapas).');return}
-  if(jobs.length>2500){say('Demasiados mapas ('+jobs.length+'). No se descarga.');return}
+  if(jobs.length>4000){say('Demasiados mapas ('+jobs.length+'). No se descarga.');return}
   saving=true;cancelSave=false;let done=0,fail=0;
   const upd=()=>say('Guardando '+done+' de '+jobs.length+' mapas'+(fail?' ('+fail+' fallos)':'')+' <button id="cx">Parar</button>',true);
   upd();
@@ -1061,7 +1063,7 @@ async function saveRoute(){
   await Promise.all([worker(),worker(),worker()]);
   saving=false;
   const n=await DB.count();
-  say((cancelSave?'Parado. ':'Listo. ')+'Guardados '+done+' mapas'+(fail?', '+fail+' fallaron':'')+'. En total hay '+n+' en el móvil.'+(fail&&!cancelSave?' Repite el botón para reintentar.':'')+' Para guardar también otra capa, cámbiala y pulsa de nuevo.');
+  say((cancelSave?'Parado. ':'Listo. ')+'Guardados '+done+' mapas'+(fail?', '+fail+' fallaron':'')+'. En total hay '+n+' en el móvil.'+(fail&&!cancelSave?' Repite el botón para reintentar.':'')+' Solo se guarda la franja de la ruta, la capa actual y los senderos.');
 }
 document.getElementById('btn-save').onclick=saveRoute;
 DB.count().then(n=>{if(n>0)say('Mapas guardados en este móvil: '+n+'.')});
