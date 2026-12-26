@@ -1,4 +1,4 @@
-Travesia Grazalema, app para el movil (v10)
+Travesia Grazalema, app para el movil (v11)
 
 Direccion: https://eduvalecillosballen-eng.github.io/Grazalema/
 1. Abrela en Safari (iPhone) o Chrome (Android) con wifi.
