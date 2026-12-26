@@ -1,10 +1,10 @@
-Travesia Grazalema, app para el movil
+Travesia Grazalema, app para el movil (v10)
 
-Para instalarla como app necesita estar en una direccion https:
-1. Sube esta carpeta entera a un hosting estatico gratuito (Netlify Drop, GitHub Pages o Cloudflare Pages).
-2. Abre la direccion en Chrome (Android) o Safari (iPhone) con internet.
-3. Menu del navegador > Instalar app / Anadir a pantalla de inicio.
-4. Abrela una vez, pulsa "Guardar ruta sin conexion" y espera a que diga "Listo".
+Direccion: https://eduvalecillosballen-eng.github.io/Grazalema/
+1. Abrela en Safari (iPhone) o Chrome (Android) con wifi.
+2. Compartir o menu > Anadir a pantalla de inicio.
+3. Pestana Mapas > Guardar topografico. Espera a "Guardado completo".
+4. Pon modo avion y abrela otra vez para comprobarlo.
 
-Sin hosting: abre index.html desde el movil con Chrome. Funciona igual,
-pero no se instala en la pantalla de inicio.
+Para cambiar la app no edites index.html: cambia fuentes/mapa_build (ruta.py, contenido.py,
+template.html), sube VERSION en ruta.py y ejecuta python3 build.py.
