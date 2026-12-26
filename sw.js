@@ -1,5 +1,5 @@
-// Travesía Grazalema v12. La app se abre siempre desde la copia guardada; una versión nueva espera a que pulses "Actualizar".
-const C='grazalema-app-v12';
+// Travesía Grazalema v13. La app se abre siempre desde la copia guardada; una versión nueva espera a que pulses "Actualizar".
+const C='grazalema-app-v13';
 const FICHEROS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./Travesia_Ronda_Benaojan.gpx'];
 self.addEventListener('install',e=>{e.waitUntil((async()=>{
   const c=await caches.open(C);
