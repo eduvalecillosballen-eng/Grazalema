@@ -1,0 +1,29 @@
+# Recoge el tiempo de AEMET cada dos horas para la app. Se desactiva sola al acabar el viaje.
+name: Tiempo de AEMET
+on:
+  schedule: [{cron: '17 */2 * * *'}]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['herramientas/aemet.py','.github/workflows/aemet.yml']
+permissions: {contents: write, actions: write}
+concurrency: aemet
+jobs:
+  tiempo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fin del viaje
+        id: fin
+        run: |
+          if [ "$(date -u +%Y%m%d)" -ge 20270102 ]; then gh workflow disable aemet.yml; echo "ya=si" >> "$GITHUB_OUTPUT"; fi
+      - name: Recoger y guardar en la rama datos
+        if: steps.fin.outputs.ya != 'si'
+        run: |
+          python3 herramientas/aemet.py /tmp/aemet.json
+          if git fetch -q origin datos; then git checkout -q -B datos FETCH_HEAD; else git checkout -q --orphan datos; git rm -rfq .; fi
+          cp /tmp/aemet.json aemet.json; git add aemet.json
+          git -c user.name="Tiempo AEMET" -c user.email="noreply@users.noreply.github.com" commit -qm "Tiempo de AEMET"
+          git push -q origin datos
