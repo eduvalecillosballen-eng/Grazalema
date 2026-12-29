@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Travesia Grazalema v15" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="Travesia Grazalema v16" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>Travesia Ronda - Benaojan</name><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright></metadata>
 <wpt lat="36.74859" lon="-5.16196"><name>D1 Estación de Ronda</name><desc>La línea empieza en la estación. Desde el centro, únete a ella donde te quede más cerca. Sal con 3 L de agua y la comida del día.</desc></wpt>
 <wpt lat="36.73533" lon="-5.25119"><name>D1 Montejaque · Fuente Nueva</name><desc>Único pueblo hasta Grazalema. Come y carga 2,5 L. Si a las 12:00 no has salido de aquí, quédate a dormir.</desc></wpt>
@@ -21,8 +21,8 @@
 <wpt lat="36.75272" lon="-5.34968"><name>D3 Puerto de los Alamillos (vuelta)</name><desc>A partir de aquí, pistas y sendas hacia Montejaque.</desc></wpt>
 <wpt lat="36.74354" lon="-5.33315"><name>D3 Arroyo del Puerto de los Alamillos</name><desc>Lo cruzaste el 30. Si baja crecido, no lo cruces y vuelve a Grazalema.</desc></wpt>
 <wpt lat="36.73709" lon="-5.29391"><name>D3 Arroyo antes de Montejaque</name><desc>Lo cruzaste el 30. Si baja crecido, no lo cruces.</desc></wpt>
-<wpt lat="36.73533" lon="-5.25119"><name>D3 Montejaque (vuelta)</name><desc>Última agua. Sal de aquí antes de las 13:50 para llegar al tren.</desc></wpt>
-<wpt lat="36.71371" lon="-5.24614"><name>D3 Estación de Benaoján-Montejaque</name><desc>Tren a Campillos a las 15:11.</desc></wpt>
+<wpt lat="36.73533" lon="-5.25119"><name>D3 Montejaque (vuelta)</name><desc>Última agua. Sal de aquí antes de las 13:50 para llegar al autobús.</desc></wpt>
+<wpt lat="36.71371" lon="-5.24614"><name>D3 Estación de Benaoján-Montejaque</name><desc>Autobús de Renfe a Antequera-Santa Ana a las 15:11.</desc></wpt>
 <trk><name>Dia 1 Ronda → Montejaque → Grazalema</name><trkseg>
 <trkpt lat="36.74855" lon="-5.16200"><ele>742</ele></trkpt>
 <trkpt lat="36.74830" lon="-5.16185"><ele>742</ele></trkpt>
