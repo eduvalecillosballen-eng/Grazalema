@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Recoge la previsión de Grazalema y los avisos de AEMET (datos abiertos, sin clave) y escribe aemet.json.
+# Revisada el 31 dic 2026.
 import json,re,sys,time,urllib.request,xml.etree.ElementTree as ET
 from datetime import datetime,timezone
 def baja(u):
