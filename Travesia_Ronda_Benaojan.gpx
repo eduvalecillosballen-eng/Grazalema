@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Travesia Grazalema v17" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="Travesia Grazalema v18" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>Travesia por Grazalema</name><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright></metadata>
 <wpt lat="36.74859" lon="-5.16196"><name>D1 Estación de Ronda</name><desc>La línea empieza en la estación. Desde el centro, únete a ella donde te quede más cerca. Sal con 3 L de agua y la comida del día.</desc></wpt>
 <wpt lat="36.73533" lon="-5.25119"><name>D1 Montejaque · Fuente Nueva</name><desc>Único pueblo hasta Grazalema. Come y carga 2,5 L. Si a las 12:00 no has salido de aquí, quédate a dormir.</desc></wpt>
@@ -10,8 +10,14 @@
 <wpt lat="36.75854" lon="-5.37367"><name>D1 Camping Tajo Rodillo</name><desc>Reserva confirmada para las noches del 30 y del 31. Teléfono de la reserva: 695 421 310.</desc></wpt>
 <wpt lat="36.75854" lon="-5.37367"><name>D2 Camping Tajo Rodillo · salida y llegada</name><desc>Sales y vuelves al mismo camping.</desc></wpt>
 <wpt lat="36.7686" lon="-5.3804"><name>D2 Las Canteras · inicio del Pinsapar</name><desc>Empieza el PR-A 347. Lleva DNI y permiso. No te salgas del sendero.</desc></wpt>
-<wpt lat="36.7665" lon="-5.3945"><name>D2 Punto más alto</name><desc>A unos 1.310 m. Desde aquí el camino va casi llano, con una bajada corta.</desc></wpt>
-<wpt lat="36.76625" lon="-5.411606683267229"><name>D2 Aquí das la vuelta</name><desc>Km 5,5, antes de la bajada larga. Vuelve por el mismo camino. Como muy tarde, a las 13:30.</desc></wpt>
+<wpt lat="36.76836" lon="-5.38852"><name>D2 Puerto de las Cumbres</name><desc>Unos 1.285 m. La mejor vista: la Serranía de Ronda detrás, y delante la reserva y el Torreón, el pico más alto de Cádiz.</desc></wpt>
+<wpt lat="36.7665" lon="-5.3945"><name>D2 Punto más alto</name><desc>A unos 1.310 m. Tramo con vistas y caída a un lado: con niebla o vértigo, despacio. Por aquí suelen verse cabras y buitres.</desc></wpt>
+<wpt lat="36.76817" lon="-5.39582"><name>D2 Pozo de nieve</name><desc>Pozo antiguo donde guardaban nieve para el verano. Hay un cartel y un desvío de unos metros a la izquierda.</desc></wpt>
+<wpt lat="36.76631" lon="-5.40052"><name>D2 Entrada al bosque de pinsapos</name><desc>El bosque más cerrado y oscuro. Empieza poco después del pozo de nieve; el punto es aproximado.</desc></wpt>
+<wpt lat="36.76625" lon="-5.411606683267229"><name>D2 Aquí das la vuelta</name><desc>Km 5,5, antes de la bajada larga. Si das la vuelta aquí a la una y media, llegas al camping sobre las tres y media.</desc></wpt>
+<wpt lat="36.77052" lon="-5.41954"><name>D2 Quejigo del Gnomo</name><desc>Roble viejo de forma rara, podado para hacer carbón. Punto aproximado, según Komoot. Volver al camping: unas 2 h 20.</desc></wpt>
+<wpt lat="36.77614" lon="-5.43183"><name>D2 Puerto del Pinar</name><desc>Unos 993 m. Sales del bosque y ves entera la cara norte de la sierra, llena de pinsapos. Punto aproximado. Volver al camping: unas 2 h 50, con mucha subida.</desc></wpt>
+<wpt lat="36.77635" lon="-5.43395"><name>D2 Fuente del Pinar</name><desc>Junto al sendero. Puede estar seca: trata el agua. Volver al camping: unas 2 h 55.</desc></wpt>
 <wpt lat="36.75854" lon="-5.37367"><name>D3 Camping Tajo Rodillo · salida</name><desc>Sales a las 08:00 con la mochila hecha.</desc></wpt>
 <wpt lat="36.75826" lon="-5.36571"><name>D3 Grazalema · plaza de España</name><desc>Autobús de Damas a Ronda, 08:45. Para en el centro del pueblo, junto al ayuntamiento.</desc></wpt>
 <wpt lat="36.74687" lon="-5.16562"><name>D3 Ronda · estación de autobuses</name><desc>Llegas a las 10:00. La estación de tren está a unos 500 m.</desc></wpt>
@@ -451,6 +457,39 @@
 <trkpt lat="36.76575" lon="-5.40970"><ele>1271</ele></trkpt>
 <trkpt lat="36.76615" lon="-5.41035"><ele>1267</ele></trkpt>
 <trkpt lat="36.76625" lon="-5.41120"><ele>1264</ele></trkpt>
-<trkpt lat="36.76625" lon="-5.41161"><ele>1263</ele></trkpt>
+<trkpt lat="36.76625" lon="-5.41230"><ele>1261</ele></trkpt>
+<trkpt lat="36.76690" lon="-5.41325"><ele>1250</ele></trkpt>
+<trkpt lat="36.76700" lon="-5.41355"><ele>1246</ele></trkpt>
+<trkpt lat="36.76725" lon="-5.41395"><ele>1241</ele></trkpt>
+<trkpt lat="36.76755" lon="-5.41460"><ele>1231</ele></trkpt>
+<trkpt lat="36.76780" lon="-5.41495"><ele>1224</ele></trkpt>
+<trkpt lat="36.76810" lon="-5.41615"><ele>1206</ele></trkpt>
+<trkpt lat="36.76810" lon="-5.41655"><ele>1201</ele></trkpt>
+<trkpt lat="36.76800" lon="-5.41680"><ele>1197</ele></trkpt>
+<trkpt lat="36.76805" lon="-5.41695"><ele>1194</ele></trkpt>
+<trkpt lat="36.76830" lon="-5.41735"><ele>1187</ele></trkpt>
+<trkpt lat="36.76910" lon="-5.41755"><ele>1172</ele></trkpt>
+<trkpt lat="36.76990" lon="-5.41850"><ele>1152</ele></trkpt>
+<trkpt lat="36.77010" lon="-5.41890"><ele>1146</ele></trkpt>
+<trkpt lat="36.77045" lon="-5.41925"><ele>1138</ele></trkpt>
+<trkpt lat="36.77065" lon="-5.42005"><ele>1131</ele></trkpt>
+<trkpt lat="36.77095" lon="-5.42025"><ele>1128</ele></trkpt>
+<trkpt lat="36.77125" lon="-5.42070"><ele>1123</ele></trkpt>
+<trkpt lat="36.77225" lon="-5.42270"><ele>1096</ele></trkpt>
+<trkpt lat="36.77235" lon="-5.42320"><ele>1091</ele></trkpt>
+<trkpt lat="36.77260" lon="-5.42345"><ele>1086</ele></trkpt>
+<trkpt lat="36.77290" lon="-5.42400"><ele>1079</ele></trkpt>
+<trkpt lat="36.77330" lon="-5.42435"><ele>1073</ele></trkpt>
+<trkpt lat="36.77325" lon="-5.42670"><ele>1062</ele></trkpt>
+<trkpt lat="36.77370" lon="-5.42730"><ele>1051</ele></trkpt>
+<trkpt lat="36.77535" lon="-5.42840"><ele>1023</ele></trkpt>
+<trkpt lat="36.77555" lon="-5.42890"><ele>1021</ele></trkpt>
+<trkpt lat="36.77560" lon="-5.43005"><ele>1014</ele></trkpt>
+<trkpt lat="36.77580" lon="-5.43095"><ele>1002</ele></trkpt>
+<trkpt lat="36.77605" lon="-5.43145"><ele>995</ele></trkpt>
+<trkpt lat="36.77630" lon="-5.43250"><ele>981</ele></trkpt>
+<trkpt lat="36.77625" lon="-5.43345"><ele>968</ele></trkpt>
+<trkpt lat="36.77570" lon="-5.43475"><ele>951</ele></trkpt>
+<trkpt lat="36.77570" lon="-5.43496"><ele>949</ele></trkpt>
 </trkseg></trk>
 </gpx>
